@@ -1,0 +1,18 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; // toàn màn hình
+  background: #fff;
+}
+
+.main {
+  flex: 1; // chiếm hết phần còn lại để đẩy footer xuống
+  width: calc(100% - 88px);
+  margin-left: 88px;
+  padding: 0 40px;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}

@@ -1,0 +1,86 @@
+.footer {
+    position: relative;
+    z-index: 99;
+    background: #222429;
+    color: #cfd3d8;
+}
+.inner {
+    width: calc(100% - 88px);
+    margin-left: 88px;
+    padding: 60px 40px 40px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+    justify-content: start;
+    gap: 32px;
+}
+.colBrand {
+    display: grid;
+    gap: 16px;
+}
+.contactList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+    li {
+        font-size: 1.5rem;
+        line-height: 1.5;
+    }
+    strong {
+        color: #e4e7eb;
+        font-weight: 600;
+    }
+}
+.col {
+    display: grid;
+    gap: 12px;
+}
+.title {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #ccc;
+}
+.linkList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+    a {
+         color: #cfd3d8;
+        text-decoration: none;
+        font-size: 1.5rem;
+        &:hover {
+            color: #fff;
+        }
+    }
+}
+.colCompany {
+    display: grid;
+    gap: 14px;
+
+}
+.infoList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+    strong {
+        color: #e4e7eb;
+        font-weight: 600;
+    }
+    li {
+        font-size: 1.5rem;
+        line-height: 1.6;
+    }
+}
+.copy {
+    max-width: 1200px;
+    margin: 0 auto; /* sẽ căn giữa */
+    padding: 20px;
+    border-top: 1px solid #847d7d;
+    color: #aeb4bb;
+    font-size: 1.4rem;
+}
