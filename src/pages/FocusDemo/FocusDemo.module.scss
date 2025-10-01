@@ -1,0 +1,118 @@
+.page {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+}
+.header {
+    display: grid;
+    gap: 10px;
+}
+.title {
+    font-size: 6rem;
+    font-weight: 800;
+    color: #141111;
+    line-height: 1.2;
+}
+.sub {
+    font-size: 1.5rem;
+    color: #453d3d;
+}
+.toolBar {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.tbBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: #111827;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    font-weight: 600;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.12s ease, box-shadow 0.12s ease,
+        background 0.12s ease, color 0.12s ease;
+    &:active {
+        transform: translateY(1px);
+    }
+}
+.tbPrimary {
+    background: #cb9c0d;
+    color: #fff;
+    &:hover {
+        opacity: 0.9;
+    }
+}
+.tbSeconday {
+    background: #170909;
+    color: #fff;
+    &:hover {
+        opacity: 0.9;
+    }
+}
+.tbNeutral {
+    background: #1692b5;
+    color: #fff;
+    &:hover {
+        opacity: 0.9;
+    }
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    min-height: 400px;
+    margin-top: 30px;
+    padding: 30px 40px;
+    background: #fff;
+    border: 1px solid rgba(17, 24, 39, 0.06);
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(31, 41, 55, 0.07);
+}
+.heading {
+    font-size: 3rem;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 30px;
+}
+.left, .right {
+    display: grid;
+    gap: 20px;
+}
+.counterBox {
+    padding: 16px;
+    border: 1px solid transparent;
+    background: #ccc;
+    border-radius: 12px;
+    display: grid;
+    gap: 10px;
+    .counterTitle {
+        font-size: 2rem;
+        font-weight: 500;
+    }
+    .counterValue {
+        font-size: 3rem;
+        font-weight: 700;
+    }
+}
+.notes {
+    display: grid;
+    gap: 12px;
+    li {
+        color: #635252;
+        font-size: 1.7rem;
+        font-weight: 700;
+    }
+}

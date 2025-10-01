@@ -1,0 +1,102 @@
+.page {
+    padding: 32px;
+}
+.heading {
+    font-size: 4rem;
+    font-weight: 700;
+    color: #1a1414;
+    line-height: 1.2;
+}
+.subHeading {
+    margin: 8px 0 32px;
+    color: #6c6666;
+    font-size: 1.4rem;
+}
+.controls {
+    margin-bottom: 16px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.btn, .btnSm {
+    padding: 10px 14px;
+    background: #ff5d2e;
+    color: #fff;
+    border-radius: 999px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    &:hover{
+        opacity: 0.9;
+    }
+}
+.btnSm {
+    padding: 8px 12px;
+    font-size: 1.4rem;
+}
+.visible {
+    background: #ffffff;
+    color: #131010;
+    border: 1px solid #777171;
+}
+.block {
+    padding: 20px;
+    background: #fff;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 16px;
+}
+.theme {
+    background: #111827;
+    color: #fff;
+}
+.section {
+    margin-top: 20px;
+}
+.loading {
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+}
+.error {
+    color: #b91c1c;
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    border-radius: 12px;
+    padding: 12px 14px;
+}
+.blockHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.blockTitle {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a1515;
+}
+.list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+    margin-top: 20px;
+}
+.item {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    color: #131212;
+    font-size: 1.4rem;
+    font-weight: 500;
+    cursor: pointer;
+    &:hover {
+        color: #274fa6;
+        background: #a29c9c;
+    }
+    .name {
+        color: #cd1508;
+        font-size: 1.6rem;
+    }
+}
+

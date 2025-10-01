@@ -61,13 +61,13 @@
   border-radius: 12px;
   box-shadow: 0 16px 32px rgba(0, 0, 0, 0.15);
   display: flex;
-  flex-direction: column;
+  flex-direction: column; /* <-- đây là lý do nút xuống hàng */
   align-items: center;
   gap: 12px;
   min-width: 320px;
   max-width: 480px;
-  animation: popIn 0.2s ease;
 }
+
 
 .modalTitle {
   font-size: 1.5rem;
@@ -82,7 +82,7 @@
   line-height: 1.5;
 }
 
-.modalWrapper > button {
+.modalWrapper > .closeBtn{
   position: absolute;
   top: 12px;
   right: 12px;
@@ -108,4 +108,16 @@
     opacity: 1;
     transform: translateY(0) scale(1);
   }
+}
+.modalWrapper .toggleBtn {
+  border: 1px solid #170e0e;
+  color: #fff;
+  background: #333; 
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 12px;
+}
+.modalWrapper .toggleBtn:active {
+  transform: translateY(1px);
+  opacity: 0.9;
 }

@@ -1,13 +1,15 @@
 import PropTypes from 'prop-types'
 import styles from './Modal.module.scss'
-import { useEffect, useState } from 'react'
+import { forwardRef, useCallback, useEffect, useImperativeHandle, useState } from 'react'
 import clsx from 'clsx';
-function Modal( {
+function Modal(props, ref) {
+    const {
     isOpen =false, 
     children,
     onAfterOpen,
     onAfterClose,
     onRequestClose,
+    onRequestOpen,
     overlayClassName,
     className,
     bodyOpenClassName = 'modal-open',
@@ -15,13 +17,27 @@ function Modal( {
     shouldCloseOnOverlayClick = true,
     shouldCloseOnEsc = true,
     closeTimeoutMS = 0,
-}) {
+    } =props;
     const [closing, setClosing] = useState(false);
+    useImperativeHandle(ref, () => {
+        return {
+            open :() => onRequestOpen(), 
+            close : () => onRequestClose(),
+            toggle :() => {
+                if(isOpen) {
+                    onRequestClose();
+                }
+                else {
+                    onRequestOpen();
+                }
+            }
+        }
+    }, [isOpen, onRequestClose, onRequestOpen])
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    const handleRequestClose = () => {
+    const handleRequestClose = useCallback(() => {
         setClosing(true)
         setTimeout(onRequestClose, closeTimeoutMS);
-    }
+    }, [closeTimeoutMS, onRequestClose])
     // Xử lý Esc
     useEffect(() => {
         if(!shouldCloseOnEsc) return;
@@ -94,4 +110,4 @@ Modal.propTypes = {
     shouldCloseOnEsc: PropTypes.bool,
     closeTimeoutMS: PropTypes.number,
 };
-export default Modal;
+export default forwardRef(Modal)

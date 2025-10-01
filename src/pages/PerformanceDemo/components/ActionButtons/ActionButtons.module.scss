@@ -1,0 +1,42 @@
+.wrap {
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.group {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.btn {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border: solid 1px transparent;
+    padding: 12px 20px;
+    border-radius: 14px;
+    font-weight: 600;
+    font-size: 1.6rem;
+    cursor: pointer;
+    transition: transform 0.12s ease, box-shadow 0.12s ease,
+        background 0.12s ease, color 0.12s ease;
+    &:active {
+        transform: translateY(1px);
+    }
+}
+.primmary {
+    background: #e16f0b;
+    color: #fff;
+    &:hover {
+        opacity: 0.9;
+    }
+}
+.secondary {
+    background: #190f06;
+    color: #fff;
+    &:hover {
+        opacity: 0.9;
+    }
+}

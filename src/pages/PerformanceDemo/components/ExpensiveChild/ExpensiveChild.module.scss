@@ -1,0 +1,55 @@
+.header {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+.title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: black;
+}
+.sub {
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-top: 10px;
+    color: #747070;
+}
+.list {
+    display: grid;
+    gap: 10px;
+    list-style: none;
+}
+.item {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 12px;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    background: #fff;
+}
+.avatarItem {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #282626;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.meta {
+    display: grid;
+    gap: 5px;
+    font-size: 1.7rem;
+    .name {
+        color: #282626;
+    }
+    .email {
+        color: #747070;
+    }
+}
